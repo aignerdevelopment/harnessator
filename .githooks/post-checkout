@@ -1,0 +1,7 @@
+#!/bin/sh
+>>> harnessator hook (managed) >>>
+# skip when this repo is not harnessator-managed
+[ -f harnessator.toml ] || exit 0
+harnessator sync || echo 'harnessator: could not sync - your agent config may be STALE; run: harnessator setup' >&2
+exit 0
+<<< harnessator hook <<<
