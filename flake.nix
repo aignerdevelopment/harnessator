@@ -7,16 +7,16 @@
     let
       # version and sha256 lines are auto-bumped by the release pipeline
       # (scripts/bump-packages.sh) from the release's checksums file.
-      version = "0.16.1-beta"; # bump:version
+      version = "1.1.2"; # bump:version
       tag = "v${version}";
 
       # hex sha256 straight from harnessator_${tag}_checksums.txt
       # (nix fetchurl accepts hex; one truth with install.sh and brew)
       sha256For = {
-        "x86_64-linux"      = "a94e7cd37fc6e8b2dd013e7aae51c432ad338df212b6a663a15740d8cc1ac20c"; # bump:sha:linux_amd64
-        "aarch64-linux"      = "a4e50e4e85aab79bc140a74a0b47c5f25d8b776a9429b6c2c6d8d09953cdfbb3"; # bump:sha:linux_arm64
-        "x86_64-darwin"      = "573e3b705fbd421b055b7196b96f6fe276d11289d2c1ef26b887a6a6e40a2060"; # bump:sha:darwin_amd64
-        "aarch64-darwin"      = "26d947aeb857515e20c9767e30d44fb30014a640b0ee56a7009b101358eb9caa"; # bump:sha:darwin_arm64
+        "x86_64-linux"       = "1a9c0a711c04431df23c846448a6e29a52871e493d140a1c3f73bcf5914ca84d"; # bump:sha:linux_amd64
+        "aarch64-linux"       = "28cafad3888e0dde93ee1c2f21e7b4890c67f844bd69c2b9e7bd6f02fc895693"; # bump:sha:linux_arm64
+        "x86_64-darwin"       = "8924acf2f20fca74a4498a89f02f2d52dc2f56d2b255783a67bdbf179ca5281d"; # bump:sha:darwin_amd64
+        "aarch64-darwin"       = "b5320cfc670bf60e6c66a8b1fb98853afd1e2a12aee125f3b9c8cd9ecbaff712"; # bump:sha:darwin_arm64
       };
 
       assetFor = {
