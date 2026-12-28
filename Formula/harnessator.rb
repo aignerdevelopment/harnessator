@@ -10,28 +10,28 @@
 class Harnessator < Formula
   desc "Package manager and policy layer for AI coding-harness configuration"
   homepage "https://github.com/aignerdevelopment/harnessator"
-  version "0.16.1-beta" # bump:version
+  version "1.2.0" # bump:version
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/aignerdevelopment/harnessator/releases/download/v#{version}/harnessator_v#{version}_darwin_arm64.tar.gz"
-      sha256 "26d947aeb857515e20c9767e30d44fb30014a640b0ee56a7009b101358eb9caa" # bump:sha:darwin_arm64
+      sha256 "423dbfaa8da0e921b253e534d285012e1df512dd02aad03e9439ee3d6b9baffe" # bump:sha:darwin_arm64
     end
     on_intel do
       url "https://github.com/aignerdevelopment/harnessator/releases/download/v#{version}/harnessator_v#{version}_darwin_amd64.tar.gz"
-      sha256 "573e3b705fbd421b055b7196b96f6fe276d11289d2c1ef26b887a6a6e40a2060" # bump:sha:darwin_amd64
+      sha256 "396f413403fbb7da3a8d0e541be57bebb2bdb49e966c542af28c3670a5a42374" # bump:sha:darwin_amd64
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/aignerdevelopment/harnessator/releases/download/v#{version}/harnessator_v#{version}_linux_arm64.tar.gz"
-      sha256 "a4e50e4e85aab79bc140a74a0b47c5f25d8b776a9429b6c2c6d8d09953cdfbb3" # bump:sha:linux_arm64
+      sha256 "7eb850b53e3f5230f42d5c74ae199b5179bafc58184fbc9b39de818b68af649c" # bump:sha:linux_arm64
     end
     on_intel do
       url "https://github.com/aignerdevelopment/harnessator/releases/download/v#{version}/harnessator_v#{version}_linux_amd64.tar.gz"
-      sha256 "a94e7cd37fc6e8b2dd013e7aae51c432ad338df212b6a663a15740d8cc1ac20c" # bump:sha:linux_amd64
+      sha256 "9129075b93feafa92b56bd46e354d0097c736b58d6e6b87b797ea17d3caa714a" # bump:sha:linux_amd64
     end
   end
 
